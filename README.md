@@ -10,7 +10,8 @@ to other sites (the Overpass font is self-hosted under `assets/fonts/`, OFL lice
 | URL | File |
 |---|---|
 | `/` | `index.html` |
-| `/terms-privacy/2026-09-01/` | `terms-privacy/2026-09-01/index.html` |
+| `/terms-privacy/2026-11-24/` | `terms-privacy/2026-11-24/index.html` (current draft) |
+| `/terms-privacy/2026-09-01/` | `terms-privacy/2026-09-01/index.html` (earlier draft, kept) |
 | `/kyc-consent/2026-09-01/` | `kyc-consent/2026-09-01/index.html` |
 | any missing path | `404.html` |
 

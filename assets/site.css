@@ -521,6 +521,13 @@ a:hover {
   letter-spacing: 0;
 }
 
+.doc h4 {
+  margin: 1.5rem 0 0.5rem;
+  font-weight: 700;
+  font-size: 1em;
+  line-height: 1.4;
+}
+
 .doc h2,
 .doc h3 {
   scroll-margin-top: 1.5rem;
