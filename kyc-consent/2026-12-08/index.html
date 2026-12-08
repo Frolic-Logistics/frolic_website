@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Consent to identity verification, version 2026-09-01 (draft) | Frolic</title>
-  <meta name="description" content="Draft consent text for traveller identity verification on Frolic, version 2026-09-01. Not yet in force.">
+  <title>Consent to identity verification, version 2026-12-08 (draft) | Frolic</title>
+  <meta name="description" content="Draft consent text for traveller identity verification on Frolic, version 2026-12-08. Not yet in force.">
   <meta name="robots" content="noindex">
-  <link rel="canonical" href="https://froliclogistics.com/kyc-consent/2026-09-01/">
+  <link rel="canonical" href="https://froliclogistics.com/kyc-consent/2026-12-08/">
   <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../../assets/site.css">
 </head>
@@ -36,7 +36,7 @@
       <h1>Consent to identity verification</h1>
       <dl class="doc-meta">
         <dt>Version</dt>
-        <dd>2026-09-01</dd>
+        <dd>2026-12-08</dd>
         <dt>Status</dt>
         <dd>Draft, not in force</dd>
         <dt>Applies to</dt>
@@ -48,37 +48,45 @@
       <p>Senders do not need to verify their identity.</p>
 
       <h2 id="what-you-agree-to">What you agree to</h2>
-      <p>By accepting this consent, you agree that Frolic and its verification provider may check the following:</p>
+      <p>By accepting this consent, you agree that Frolic and its verification provider, LuckPay, may check the following:</p>
       <ul>
-        <li><strong>Aadhaar:</strong> you sign in to DigiLocker on our verification provider’s page and choose to share your Aadhaar details with them.</li>
-        <li><strong>Driving licence:</strong> you give your licence number and date of birth, and our provider checks them against the government’s Parivahan records.</li>
-        <li><strong>Vehicle registration:</strong> you give your vehicle’s registration number, and our provider checks its registration certificate.</li>
+        <li><strong>Aadhaar and driving licence:</strong> both come through DigiLocker. You sign in to DigiLocker on the verification page and choose to share your documents with LuckPay.</li>
+        <li><strong>PAN:</strong> LuckPay’s DigiLocker request also fetches your PAN, and this can’t be switched off. LuckPay receives your PAN. Frolic never reads or stores it.</li>
+        <li><strong>Vehicle registration:</strong> you give your vehicle’s registration (RC) number, and LuckPay checks its registration certificate.</li>
       </ul>
+      <p>To start the DigiLocker step, Frolic gives LuckPay your mobile number and the name on your Frolic profile. LuckPay sends the DigiLocker link to your mobile by SMS.</p>
 
       <h2 id="provider">Who does the checking</h2>
-      <p><mark class="todo">[Name of the verification provider]</mark>, a licensed verification provider acting on Frolic’s instructions.</p>
+      <p>LuckPay (<mark class="todo">[LP Fintech’s legal name, to confirm]</mark>), a verification provider acting on Frolic’s instructions.</p>
+      <p>LuckPay’s DigiLocker step runs on a page of Digitap, LuckPay’s technology partner for that step.</p>
 
       <h2 id="kept">What Frolic keeps</h2>
+      <p>LuckPay sends Frolic the result of the DigiLocker step as one report. Frolic reads the items below from it in memory, then discards the report straight away. The report is never saved: not in a database, a file or a log.</p>
       <ul>
         <li>whether each check succeeded, and when</li>
         <li>your name as shown on your Aadhaar</li>
         <li>the last four digits of your Aadhaar</li>
+        <li>your name as shown on your driving licence</li>
+        <li>the last four digits of your driving licence number</li>
         <li>the vehicle classes on your driving licence and how long it is valid</li>
-        <li>your vehicle’s registration number in masked form (state, RTO and last four digits) and how long its registration is valid</li>
+        <li>your vehicle’s registration number in masked form (state, RTO and last four digits), its category (two-wheeler or four-wheeler), and how long its registration and insurance are valid</li>
+        <li>whether the name of your vehicle’s registered owner matches yours</li>
         <li>the provider’s reference for each check</li>
       </ul>
 
       <h2 id="never-stored">What Frolic never stores</h2>
-      <p>Your Aadhaar number, Aadhaar XML, driving licence number, date of birth, the address or photo on an identity document, any image of an identity document, or the name of your vehicle’s registered owner.</p>
+      <p>Your Aadhaar number, Aadhaar XML, driving licence number, PAN, date of birth, the address or photo on an identity document, any image of an identity document, the DigiLocker report itself or the photos in it, the mobile number and email linked to your Aadhaar, or the name of your vehicle’s registered owner.</p>
+      <p>The registered owner’s name is used only to check that it matches yours, and is never stored.</p>
 
       <h2 id="withdraw">Withdrawing your consent</h2>
       <p>You can withdraw this consent at any time <mark class="todo">[how: in the app’s settings, or by email]</mark>. You will then not be able to post new trips. Withdrawing does not undo checks already done.</p>
 
       <h2 id="retention">How long we keep it</h2>
       <p><mark class="todo">[Retention period for verification results, including after you delete your account, to be confirmed.]</mark></p>
+      <p>LuckPay keeps the documents it receives under its own terms: <mark class="todo">[LuckPay’s retention period and data location, to confirm: L13]</mark>.</p>
 
       <h2 id="questions">Questions and complaints</h2>
-      <p>Email <a href="mailto:support@froliclogistics.com">support@froliclogistics.com</a>. Our <a href="../../terms-privacy/2026-09-01/">Privacy Policy</a> explains how we handle all your personal data and how to reach our Grievance Officer.</p>
+      <p>Email <a href="mailto:support@froliclogistics.com">support@froliclogistics.com</a>. Our <a href="../../terms-privacy/2026-12-08/">Privacy Policy</a> explains how we handle all your personal data and how to reach our Grievance Officer.</p>
     </div>
   </main>
 
@@ -87,7 +95,7 @@
       <p>© 2026 Frolic Logistics Private Limited</p>
       <ul>
         <li><a href="../../">Home</a></li>
-        <li><a href="../../terms-privacy/2026-09-01/">Terms and privacy</a></li>
+        <li><a href="../../terms-privacy/2026-12-08/">Terms and privacy</a></li>
         <li><a href="mailto:support@froliclogistics.com">support@froliclogistics.com</a></li>
       </ul>
     </div>
