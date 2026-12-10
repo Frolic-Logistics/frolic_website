@@ -10,10 +10,13 @@ to other sites (the Overpass font is self-hosted under `assets/fonts/`, OFL lice
 | URL | File |
 |---|---|
 | `/` | `index.html` |
-| `/terms-privacy/2026-12-08/` | `terms-privacy/2026-12-08/index.html` (current draft) |
+| `/terms-privacy/2026-12-10/` | `terms-privacy/2026-12-10/index.html` (current draft) |
+| `/terms-privacy/2026-12-08/` | `terms-privacy/2026-12-08/index.html` (earlier draft, kept) |
 | `/terms-privacy/2026-11-24/` | `terms-privacy/2026-11-24/index.html` (earlier draft, kept) |
 | `/terms-privacy/2026-09-01/` | `terms-privacy/2026-09-01/index.html` (earlier draft, kept) |
-| `/kyc-consent/2026-12-08/` | `kyc-consent/2026-12-08/index.html` (current draft) |
+| `/kyc-consent/2026-12-10/` | `kyc-consent/2026-12-10/index.html` (current draft) |
+| `/kyc-consent/2026-12-08/` | `kyc-consent/2026-12-08/index.html` (earlier draft, kept) |
+| `/delete-account/` | `delete-account/index.html` (not versioned: Google Play's account-deletion link) |
 | `/kyc-consent/2026-09-01/` | `kyc-consent/2026-09-01/index.html` (earlier draft, kept) |
 | any missing path | `404.html` |
 
